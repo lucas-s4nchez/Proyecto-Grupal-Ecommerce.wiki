@@ -3,16 +3,21 @@ Para nuestra sorpresa la creación e inscripción del grupo salió muy bien, fue
 Herramienta utilizada: IdeaBoardz
 
 - Sprint 0:
-https://ideaboardz.com/for/Sprint%200/4974633
+https://ideaboardz.com/for/Sprint%200/4974358
 
 - Sprint 1:
-https://ideaboardz.com/for/Sprint%201/4974637
+https://ideaboardz.com/for/Sprint%201/4974357
 
 - Sprint 2:
-https://ideaboardz.com/for/Sprint%202/4974638
+https://ideaboardz.com/for/Sprint%202/4974360
 
 - Sprint 3:
-https://ideaboardz.com/for/Sprint%203/4974640
+https://ideaboardz.com/for/Sprint%2003/4974361
 
 - Sprint 4:
-https://ideaboardz.com/for/Sprint%204/4974642
+https://ideaboardz.com/for/Sprint%2004/4974363
+
+Link al video de presentación:
+
+[Link al video](https://drive.google.com/file/d/1UEvX12kx_FZMmEYFn3XssYyZHYMB7L8A/view?usp=sharing)
+
