@@ -26,7 +26,7 @@ El enfoque principal será trabajar en equipo, fomentando la comunicación fluid
 
 
 ## Link al video de presentación de demo:
-- [Video de presentación de demo](https://drive.google.com/file/d/1UEvX12kx_FZMmEYFn3XssYyZHYMB7L8A/view?usp=sharing)
+- [Video de presentación de demo](https://drive.google.com/file/d/1F2Kcmqt9fb2Y97dA42Cl3y07kojRvnjp/view?usp=drive_link)
 
 ###  Este es el enlace del repositorio que usamos para el proyecto anterior de la materia FullStack
 
